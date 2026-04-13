@@ -324,11 +324,6 @@ spec:
 
 ---
 
-<img width="1920" height="1080" alt="Снимок экрана (3343)" src="https://github.com/user-attachments/assets/ff445760-1443-4b3c-b0b8-10fa486135be" />
-
-
----
-
 ### 1. MySQL: Настроен кластер из 2-х хостов (Master + Replicas) в окружении PRESTABLE. Включена защита от удаления и        шифрование дисков KMS. Время бэкапа — 23:59.
 
 <img width="1920" height="1080" alt="Снимок экрана (3346)" src="https://github.com/user-attachments/assets/fceda887-b162-4ef5-b79a-1fdfead84528" />
@@ -342,6 +337,12 @@ spec:
 ---
 
 ### 3. Доступ: Подключение к кластеру выполнено через kubectl. Сервис phpMyAdmin запущен и доступен через внешний Load Balancer. База данных успешно подключена.
+
+---
+
+<img width="1920" height="1080" alt="Снимок экрана (3343)" src="https://github.com/user-attachments/assets/831d3bda-4024-470a-82fa-7c7ec54f0731" />
+
+---
 
 <img width="1920" height="1080" alt="Снимок экрана (3344)" src="https://github.com/user-attachments/assets/156f9ec2-3726-441d-a51c-fbcec5ac1362" />
 
