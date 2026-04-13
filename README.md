@@ -348,8 +348,9 @@ spec:
 
 ---
 
+<img width="1920" height="1080" alt="Снимок экрана (3345)" src="https://github.com/user-attachments/assets/ab445194-46c8-4d38-9f0e-48816b5995d2" />
 
-
+---
 
 
 
